@@ -1,0 +1,21 @@
+{
+  "name": "sevak-api-gateway",
+  "version": "1.0.0",
+  "description": "This is the API Gateway for the other services this services will validate that the request is valid or not and will send the request to the particular services",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "prod": "node dist/index.js"
+  },
+  "keywords": [],
+  "author": "Sevak Digital Technologies",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-http-proxy": "^2.1.2",
+    "morgan": "^1.11.0",
+    "winston": "^3.19.0"
+  }
+}
